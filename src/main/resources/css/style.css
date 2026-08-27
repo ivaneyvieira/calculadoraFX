@@ -1,0 +1,97 @@
+/* Estilos gerais */
+.root {
+    -fx-background-color: #2d2d2d;
+    -fx-font-family: "Arial";
+}
+
+/* Display da equação */
+.equation-display {
+    -fx-text-fill: #888888;
+    -fx-alignment: CENTER-RIGHT;
+    -fx-padding: 5 10 0 10;
+    -fx-wrap-text: true;
+}
+
+/* Display do resultado */
+.result-display {
+    -fx-text-fill: #ffffff;
+    -fx-alignment: CENTER-RIGHT;
+    -fx-padding: 0 10 10 10;
+    -fx-wrap-text: true;
+}
+
+/* Botões de número */
+.btn-number {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+}
+
+.btn-number:hover {
+    -fx-background-color: #4d4d4d;
+}
+
+.btn-number:pressed {
+    -fx-background-color: #5d5d5d;
+}
+
+/* Botões de operador */
+.btn-operator {
+    -fx-background-color: #ff9500;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+}
+
+.btn-operator:hover {
+    -fx-background-color: #ffaa33;
+}
+
+.btn-operator:pressed {
+    -fx-background-color: #ffbb66;
+}
+
+/* Botões de função (C, ±, %) */
+.btn-function {
+    -fx-background-color: #a5a5a5;
+    -fx-text-fill: #000000;
+    -fx-font-size: 18px;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+}
+
+.btn-function:hover {
+    -fx-background-color: #b5b5b5;
+}
+
+.btn-function:pressed {
+    -fx-background-color: #c5c5c5;
+}
+
+/* Botão de igual */
+.btn-equals {
+    -fx-background-color: #34c759;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+}
+
+.btn-equals:hover {
+    -fx-background-color: #4cd964;
+}
+
+.btn-equals:pressed {
+    -fx-background-color: #5ce674;
+}

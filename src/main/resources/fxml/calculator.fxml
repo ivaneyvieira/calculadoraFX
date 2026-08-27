@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.calculator.controller.CalculatorController"
+      styleClass="root"
+      spacing="10"
+      prefWidth="300"
+      prefHeight="400">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Display da equação -->
+    <Label fx:id="equationDisplay"
+           styleClass="equation-display"
+           text="0"
+           maxWidth="1.7976931348623157E308"
+           alignment="CENTER_RIGHT">
+        <font>
+            <Font size="16"/>
+        </font>
+    </Label>
+
+    <!-- Display do resultado -->
+    <Label fx:id="resultDisplay"
+           styleClass="result-display"
+           text="0"
+           maxWidth="1.7976931348623157E308"
+           alignment="CENTER_RIGHT">
+        <font>
+            <Font size="28"/>
+        </font>
+    </Label>
+
+    <!-- Grid de botões -->
+    <GridPane hgap="5" vgap="5" fx:id="buttonGrid">
+        <columnConstraints>
+            <ColumnConstraints minWidth="60" prefWidth="60" maxWidth="80"/>
+            <ColumnConstraints minWidth="60" prefWidth="60" maxWidth="80"/>
+            <ColumnConstraints minWidth="60" prefWidth="60" maxWidth="80"/>
+            <ColumnConstraints minWidth="60" prefWidth="60" maxWidth="80"/>
+        </columnConstraints>
+
+        <!-- Linha 1: C, ±, %, ÷ -->
+        <Button fx:id="btnClear" text="C" GridPane.columnIndex="0" GridPane.rowIndex="0"
+                onAction="#onClear" styleClass="btn-function"/>
+        <Button fx:id="btnNegate" text="±" GridPane.columnIndex="1" GridPane.rowIndex="0"
+                onAction="#onNegate" styleClass="btn-function"/>
+        <Button fx:id="btnPercent" GridPane.columnIndex="2" GridPane.rowIndex="0"
+                onAction="#onPercent" styleClass="btn-function"/>
+        <Button fx:id="btnDivide" text="÷" GridPane.columnIndex="3" GridPane.rowIndex="0"
+                onAction="#onOperator" styleClass="btn-operator"/>
+
+        <!-- Linha 2: 7, 8, 9, × -->
+        <Button fx:id="btn7" text="7" GridPane.columnIndex="0" GridPane.rowIndex="1"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn8" text="8" GridPane.columnIndex="1" GridPane.rowIndex="1"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn9" text="9" GridPane.columnIndex="2" GridPane.rowIndex="1"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btnMultiply" text="×" GridPane.columnIndex="3" GridPane.rowIndex="1"
+                onAction="#onOperator" styleClass="btn-operator"/>
+
+        <!-- Linha 3: 4, 5, 6, - -->
+        <Button fx:id="btn4" text="4" GridPane.columnIndex="0" GridPane.rowIndex="2"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn5" text="5" GridPane.columnIndex="1" GridPane.rowIndex="2"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn6" text="6" GridPane.columnIndex="2" GridPane.rowIndex="2"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btnSubtract" text="-" GridPane.columnIndex="3" GridPane.rowIndex="2"
+                onAction="#onOperator" styleClass="btn-operator"/>
+
+        <!-- Linha 4: 1, 2, 3, + -->
+        <Button fx:id="btn1" text="1" GridPane.columnIndex="0" GridPane.rowIndex="3"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn2" text="2" GridPane.columnIndex="1" GridPane.rowIndex="3"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btn3" text="3" GridPane.columnIndex="2" GridPane.rowIndex="3"
+                onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btnAdd" text="+" GridPane.columnIndex="3" GridPane.rowIndex="3"
+                onAction="#onOperator" styleClass="btn-operator"/>
+
+        <!-- Linha 5: 0, ., = -->
+        <Button fx:id="btn0" text="0" GridPane.columnIndex="0" GridPane.rowIndex="4"
+                GridPane.columnSpan="2" onAction="#onDigit" styleClass="btn-number"/>
+        <Button fx:id="btnDecimal" text="." GridPane.columnIndex="2" GridPane.rowIndex="4"
+                onAction="#onDecimal" styleClass="btn-number"/>
+        <Button fx:id="btnEquals" text="=" GridPane.columnIndex="3" GridPane.rowIndex="4"
+                onAction="#onEquals" styleClass="btn-equals"/>
+    </GridPane>
+</VBox>
